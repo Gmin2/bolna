@@ -178,3 +178,5 @@ scripts/
 docs/
 GRAPH_AGENT_GUIDE.md
 .env.example
+# benchmark output (committed separately on data branch via -f)
+tests/benchmarks/reports/

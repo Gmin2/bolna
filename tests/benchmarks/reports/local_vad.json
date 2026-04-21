@@ -1,0 +1,45 @@
+{
+  "captured_at_utc": "2026-04-20T19:22:19+00:00",
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-107-generic-x86_64-with-glibc2.39",
+  "config": {
+    "pre_speech_ms": 500,
+    "vad_threshold": 0.5,
+    "min_silence_ms": 100,
+    "input_chunk_ms": 20
+  },
+  "runs": [
+    {
+      "fixture": "leading_speech.wav",
+      "sample_rate": 16000,
+      "duration_ms": 6000.0,
+      "ground_truth_speech_start_ms": 1500,
+      "first_local_speech_start_ms": 1474.0,
+      "speech_start_detection_latency_ms": -26.0,
+      "pre_speech_audio_recovered_ms": 500.0,
+      "n_speech_started_events": 2,
+      "n_speech_ended_events": 2,
+      "false_speech_started": null,
+      "vad_inference_avg_ms_per_chunk": 0.234,
+      "vad_inference_chunks": 300,
+      "realtime_factor": 85.5,
+      "wall_clock_elapsed_s": 0.16
+    },
+    {
+      "fixture": "pure_silence.wav",
+      "sample_rate": 16000,
+      "duration_ms": 30000.0,
+      "ground_truth_speech_start_ms": null,
+      "first_local_speech_start_ms": null,
+      "speech_start_detection_latency_ms": null,
+      "pre_speech_audio_recovered_ms": 0,
+      "n_speech_started_events": 0,
+      "n_speech_ended_events": 0,
+      "false_speech_started": 0,
+      "vad_inference_avg_ms_per_chunk": 0.2,
+      "vad_inference_chunks": 1500,
+      "realtime_factor": 100.1,
+      "wall_clock_elapsed_s": 0.37
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "wav": "leading_speech.wav",
+  "sample_rate": 16000,
+  "total_ms": 6000,
+  "speech_start_ms": 1500,
+  "speech_end_ms": 5000,
+  "description": "silence -> speech -> silence; ground truth speech starts at 1500ms",
+  "ground_truth_transcript": "And says, how do I get to Dublin? And the answer that",
+  "ground_truth_source": "deepgram nova-2-general pre-recorded"
+}

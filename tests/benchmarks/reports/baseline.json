@@ -1,0 +1,64 @@
+{
+  "captured_at_utc": "2026-04-21T08:05:01+00:00",
+  "bolna_version": "0.10.8",
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-107-generic-x86_64-with-glibc2.39",
+  "runs": [
+    {
+      "wav_path": "tests/benchmarks/fixtures/leading_speech.wav",
+      "fixture_meta": {
+        "wav": "leading_speech.wav",
+        "sample_rate": 16000,
+        "total_ms": 6000,
+        "speech_start_ms": 1500,
+        "speech_end_ms": 5000,
+        "description": "silence -> speech -> silence; ground truth speech starts at 1500ms",
+        "ground_truth_transcript": "And says, how do I get to Dublin? And the answer that",
+        "ground_truth_source": "deepgram nova-2-general pre-recorded"
+      },
+      "input_audio_ms": 6000.0,
+      "transcriber_audio_ms": 6000.0,
+      "transcriber_coverage_ratio": 1.0,
+      "transcriber_packet_count": 30,
+      "first_transcriber_packet_wall_ms": 181.1,
+      "saw_eos": true,
+      "speech_event_count": 0,
+      "speech_started_count": 0,
+      "speech_ended_count": 0,
+      "first_speech_started_media_ts_ms": null,
+      "first_speech_started_wall_ms": null,
+      "first_speech_started_pre_speech_bytes": null,
+      "pre_speech_flush_packet_count": 0,
+      "pre_speech_bytes_flushed_to_transcriber": 0,
+      "pre_speech_flush_ms": 0.0,
+      "wall_clock_elapsed_s": 5.98
+    },
+    {
+      "wav_path": "tests/benchmarks/fixtures/pure_silence.wav",
+      "fixture_meta": {
+        "wav": "pure_silence.wav",
+        "sample_rate": 16000,
+        "total_ms": 30000,
+        "speech_start_ms": null,
+        "speech_end_ms": null,
+        "description": "30s silence; any speech_started event is a false trigger"
+      },
+      "input_audio_ms": 30000.0,
+      "transcriber_audio_ms": 30000.0,
+      "transcriber_coverage_ratio": 1.0,
+      "transcriber_packet_count": 150,
+      "first_transcriber_packet_wall_ms": 180.56,
+      "saw_eos": true,
+      "speech_event_count": 0,
+      "speech_started_count": 0,
+      "speech_ended_count": 0,
+      "first_speech_started_media_ts_ms": null,
+      "first_speech_started_wall_ms": null,
+      "first_speech_started_pre_speech_bytes": null,
+      "pre_speech_flush_packet_count": 0,
+      "pre_speech_bytes_flushed_to_transcriber": 0,
+      "pre_speech_flush_ms": 0.0,
+      "wall_clock_elapsed_s": 29.99
+    }
+  ]
+}

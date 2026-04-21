@@ -1,0 +1,104 @@
+{
+  "captured_at_utc": "2026-04-21T05:27:07+00:00",
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-107-generic-x86_64-with-glibc2.39",
+  "deepgram_model": "nova-2-general",
+  "vad_config": {
+    "sample_rate": 8000,
+    "threshold": 0.5,
+    "min_silence_ms": 100,
+    "speech_pad_ms": 30,
+    "pre_speech_ms": 500
+  },
+  "fixtures": [
+    {
+      "wav_path": "tests/benchmarks/fixtures/leading_speech.wav",
+      "ground_truth": "And says, how do I get to Dublin? And the answer that",
+      "runs": [
+        {
+          "wav_path": "tests/benchmarks/fixtures/leading_speech.wav",
+          "vad_enabled": false,
+          "wall_clock_elapsed_s": 6.31,
+          "deepgram_summary": {
+            "bytes_sent_to_deepgram": 48000,
+            "audio_ms_sent_to_deepgram": 6000.0,
+            "event_counts": {
+              "Results": 8,
+              "SpeechStarted": 2,
+              "Metadata": 1
+            },
+            "first_speech_started_ms": 2049.88,
+            "first_interim_transcript_ms": 2471.32,
+            "final_transcript": "And says, how do I get to Dublin? And the answer to that"
+          },
+          "local_speech_events": [],
+          "first_local_speech_started_ms": null,
+          "wer_vs_ground_truth": 0.08333333333333333,
+          "raw_log_path": "tests/benchmarks/reports/deepgram_raw/leading_speech__main.json"
+        },
+        {
+          "wav_path": "tests/benchmarks/fixtures/leading_speech.wav",
+          "vad_enabled": true,
+          "wall_clock_elapsed_s": 6.57,
+          "deepgram_summary": {
+            "bytes_sent_to_deepgram": 32800,
+            "audio_ms_sent_to_deepgram": 4100.0,
+            "event_counts": {
+              "SpeechStarted": 2,
+              "Results": 6,
+              "Metadata": 1
+            },
+            "first_speech_started_ms": 2059.42,
+            "first_interim_transcript_ms": 2461.81,
+            "final_transcript": "And says, how do I get to Dublin? And the answer to that"
+          },
+          "local_speech_events": [
+            {
+              "type": "speech_started",
+              "source": "local_silero",
+              "media_ts_ms": 1520,
+              "wall_clock_monotonic": 4164.579219527,
+              "sample_offset": 11792,
+              "pre_speech_bytes": 4000,
+              "call_sid": "CA000000000000000000000000000000",
+              "stream_sid": "MZ000000000000000000000000000000"
+            },
+            {
+              "type": "speech_ended",
+              "source": "local_silero",
+              "media_ts_ms": 3700,
+              "wall_clock_monotonic": 4166.759558165,
+              "sample_offset": 28656,
+              "pre_speech_bytes": 0,
+              "call_sid": "CA000000000000000000000000000000",
+              "stream_sid": "MZ000000000000000000000000000000"
+            },
+            {
+              "type": "speech_started",
+              "source": "local_silero",
+              "media_ts_ms": 4220,
+              "wall_clock_monotonic": 4167.278562424,
+              "sample_offset": 33296,
+              "pre_speech_bytes": 4000,
+              "call_sid": "CA000000000000000000000000000000",
+              "stream_sid": "MZ000000000000000000000000000000"
+            },
+            {
+              "type": "speech_ended",
+              "source": "local_silero",
+              "media_ts_ms": 5180,
+              "wall_clock_monotonic": 4168.23912405,
+              "sample_offset": 40432,
+              "pre_speech_bytes": 0,
+              "call_sid": "CA000000000000000000000000000000",
+              "stream_sid": "MZ000000000000000000000000000000"
+            }
+          ],
+          "first_local_speech_started_ms": 1522.25,
+          "wer_vs_ground_truth": 0.08333333333333333,
+          "raw_log_path": "tests/benchmarks/reports/deepgram_raw/leading_speech__vad-on.json"
+        }
+      ]
+    }
+  ]
+}

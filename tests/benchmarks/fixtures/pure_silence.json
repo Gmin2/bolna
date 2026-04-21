@@ -1,0 +1,8 @@
+{
+  "wav": "pure_silence.wav",
+  "sample_rate": 16000,
+  "total_ms": 30000,
+  "speech_start_ms": null,
+  "speech_end_ms": null,
+  "description": "30s silence; any speech_started event is a false trigger"
+}

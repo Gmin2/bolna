@@ -1,0 +1,529 @@
+{
+  "wav_path": "tests/benchmarks/fixtures/leading_speech.wav",
+  "mode": "main",
+  "deepgram_summary": {
+    "bytes_sent_to_deepgram": 48000,
+    "audio_ms_sent_to_deepgram": 6000.0,
+    "event_counts": {
+      "Results": 8,
+      "SpeechStarted": 2,
+      "Metadata": 1
+    },
+    "first_speech_started_ms": 2049.88,
+    "first_interim_transcript_ms": 2471.32,
+    "final_transcript": "And says, how do I get to Dublin? And the answer to that"
+  },
+  "raw_events": [
+    {
+      "arrival_wall_ms_since_open": 1519.2,
+      "raw": {
+        "type": "Results",
+        "channel_index": [
+          0,
+          1
+        ],
+        "duration": 1.1999375,
+        "start": 0.0,
+        "is_final": false,
+        "speech_final": false,
+        "channel": {
+          "alternatives": [
+            {
+              "transcript": "",
+              "confidence": 0.0,
+              "words": []
+            }
+          ]
+        },
+        "metadata": {
+          "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+          "model_info": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          },
+          "model_uuid": "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        },
+        "from_finalize": false
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 2049.88,
+      "raw": {
+        "type": "SpeechStarted",
+        "channel": [
+          0,
+          1
+        ],
+        "timestamp": 1.57
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 2471.32,
+      "raw": {
+        "type": "Results",
+        "channel_index": [
+          0,
+          1
+        ],
+        "duration": 2.1999376,
+        "start": 0.0,
+        "is_final": false,
+        "speech_final": false,
+        "channel": {
+          "alternatives": [
+            {
+              "transcript": "And says, how",
+              "confidence": 0.8339844,
+              "words": [
+                {
+                  "word": "and",
+                  "start": 1.28,
+                  "end": 1.5999999,
+                  "confidence": 0.7426758,
+                  "punctuated_word": "And"
+                },
+                {
+                  "word": "says",
+                  "start": 1.5999999,
+                  "end": 1.8399999,
+                  "confidence": 0.8339844,
+                  "punctuated_word": "says,"
+                },
+                {
+                  "word": "how",
+                  "start": 1.8399999,
+                  "end": 2.1999376,
+                  "confidence": 0.9404297,
+                  "punctuated_word": "how"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+          "model_info": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          },
+          "model_uuid": "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        },
+        "from_finalize": false
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 3479.99,
+      "raw": {
+        "type": "Results",
+        "channel_index": [
+          0,
+          1
+        ],
+        "duration": 3.1999376,
+        "start": 0.0,
+        "is_final": false,
+        "speech_final": false,
+        "channel": {
+          "alternatives": [
+            {
+              "transcript": "And says, how do I get to",
+              "confidence": 0.984375,
+              "words": [
+                {
+                  "word": "and",
+                  "start": 1.36,
+                  "end": 1.68,
+                  "confidence": 0.52441406,
+                  "punctuated_word": "And"
+                },
+                {
+                  "word": "says",
+                  "start": 1.68,
+                  "end": 2.0,
+                  "confidence": 0.91381836,
+                  "punctuated_word": "says,"
+                },
+                {
+                  "word": "how",
+                  "start": 2.0,
+                  "end": 2.1599998,
+                  "confidence": 0.9941406,
+                  "punctuated_word": "how"
+                },
+                {
+                  "word": "do",
+                  "start": 2.1599998,
+                  "end": 2.32,
+                  "confidence": 0.99316406,
+                  "punctuated_word": "do"
+                },
+                {
+                  "word": "i",
+                  "start": 2.32,
+                  "end": 2.48,
+                  "confidence": 0.984375,
+                  "punctuated_word": "I"
+                },
+                {
+                  "word": "get",
+                  "start": 2.48,
+                  "end": 2.72,
+                  "confidence": 0.9941406,
+                  "punctuated_word": "get"
+                },
+                {
+                  "word": "to",
+                  "start": 2.72,
+                  "end": 3.1999376,
+                  "confidence": 0.96875,
+                  "punctuated_word": "to"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+          "model_info": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          },
+          "model_uuid": "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        },
+        "from_finalize": false
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 4302.12,
+      "raw": {
+        "type": "Results",
+        "channel_index": [
+          0,
+          1
+        ],
+        "duration": 3.93,
+        "start": 0.0,
+        "is_final": true,
+        "speech_final": true,
+        "channel": {
+          "alternatives": [
+            {
+              "transcript": "And says, how do I get to Dublin?",
+              "confidence": 0.9980469,
+              "words": [
+                {
+                  "word": "and",
+                  "start": 1.36,
+                  "end": 1.68,
+                  "confidence": 0.6899414,
+                  "punctuated_word": "And"
+                },
+                {
+                  "word": "says",
+                  "start": 1.68,
+                  "end": 2.0,
+                  "confidence": 0.9746094,
+                  "punctuated_word": "says,"
+                },
+                {
+                  "word": "how",
+                  "start": 2.0,
+                  "end": 2.24,
+                  "confidence": 0.98828125,
+                  "punctuated_word": "how"
+                },
+                {
+                  "word": "do",
+                  "start": 2.24,
+                  "end": 2.3999999,
+                  "confidence": 0.9980469,
+                  "punctuated_word": "do"
+                },
+                {
+                  "word": "i",
+                  "start": 2.3999999,
+                  "end": 2.56,
+                  "confidence": 1.0,
+                  "punctuated_word": "I"
+                },
+                {
+                  "word": "get",
+                  "start": 2.56,
+                  "end": 2.8,
+                  "confidence": 1.0,
+                  "punctuated_word": "get"
+                },
+                {
+                  "word": "to",
+                  "start": 2.8,
+                  "end": 2.96,
+                  "confidence": 1.0,
+                  "punctuated_word": "to"
+                },
+                {
+                  "word": "dublin",
+                  "start": 2.96,
+                  "end": 3.46,
+                  "confidence": 0.9165039,
+                  "punctuated_word": "Dublin?"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+          "model_info": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          },
+          "model_uuid": "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        },
+        "from_finalize": false
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 4657.68,
+      "raw": {
+        "type": "SpeechStarted",
+        "channel": [
+          0,
+          1
+        ],
+        "timestamp": 4.25
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 5280.24,
+      "raw": {
+        "type": "Results",
+        "channel_index": [
+          0,
+          1
+        ],
+        "duration": 1.0699375,
+        "start": 3.93,
+        "is_final": false,
+        "speech_final": false,
+        "channel": {
+          "alternatives": [
+            {
+              "transcript": "And the answer to that",
+              "confidence": 1.0,
+              "words": [
+                {
+                  "word": "and",
+                  "start": 4.09,
+                  "end": 4.1439877,
+                  "confidence": 1.0,
+                  "punctuated_word": "And"
+                },
+                {
+                  "word": "the",
+                  "start": 4.1439877,
+                  "end": 4.357975,
+                  "confidence": 1.0,
+                  "punctuated_word": "the"
+                },
+                {
+                  "word": "answer",
+                  "start": 4.357975,
+                  "end": 4.4999375,
+                  "confidence": 1.0,
+                  "punctuated_word": "answer"
+                },
+                {
+                  "word": "to",
+                  "start": 4.4999375,
+                  "end": 4.7499375,
+                  "confidence": 0.7998047,
+                  "punctuated_word": "to"
+                },
+                {
+                  "word": "that",
+                  "start": 4.7499375,
+                  "end": 4.9999375,
+                  "confidence": 1.0,
+                  "punctuated_word": "that"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+          "model_info": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          },
+          "model_uuid": "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        },
+        "from_finalize": false
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 5899.81,
+      "raw": {
+        "type": "Results",
+        "channel_index": [
+          0,
+          1
+        ],
+        "duration": 1.6099999,
+        "start": 3.93,
+        "is_final": true,
+        "speech_final": true,
+        "channel": {
+          "alternatives": [
+            {
+              "transcript": "And the answer to that",
+              "confidence": 0.9892578,
+              "words": [
+                {
+                  "word": "and",
+                  "start": 4.09,
+                  "end": 4.33,
+                  "confidence": 1.0,
+                  "punctuated_word": "And"
+                },
+                {
+                  "word": "the",
+                  "start": 4.33,
+                  "end": 4.4900002,
+                  "confidence": 0.9892578,
+                  "punctuated_word": "the"
+                },
+                {
+                  "word": "answer",
+                  "start": 4.4900002,
+                  "end": 4.9700003,
+                  "confidence": 0.9970703,
+                  "punctuated_word": "answer"
+                },
+                {
+                  "word": "to",
+                  "start": 4.9700003,
+                  "end": 5.05,
+                  "confidence": 0.59765625,
+                  "punctuated_word": "to"
+                },
+                {
+                  "word": "that",
+                  "start": 5.05,
+                  "end": 5.54,
+                  "confidence": 0.9838867,
+                  "punctuated_word": "that"
+                }
+              ]
+            }
+          ]
+        },
+        "metadata": {
+          "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+          "model_info": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          },
+          "model_uuid": "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        },
+        "from_finalize": false
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 6314.2,
+      "raw": {
+        "type": "Results",
+        "channel_index": [
+          0,
+          1
+        ],
+        "duration": 0.45993757,
+        "start": 5.54,
+        "is_final": true,
+        "speech_final": true,
+        "channel": {
+          "alternatives": [
+            {
+              "transcript": "",
+              "confidence": 0.0,
+              "words": []
+            }
+          ]
+        },
+        "metadata": {
+          "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+          "model_info": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          },
+          "model_uuid": "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        },
+        "from_finalize": false
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 6314.26,
+      "raw": {
+        "type": "Results",
+        "channel_index": [
+          0,
+          1
+        ],
+        "duration": 0.0,
+        "start": 5.9999375,
+        "is_final": true,
+        "speech_final": true,
+        "channel": {
+          "alternatives": [
+            {
+              "transcript": "",
+              "confidence": 0.0,
+              "words": []
+            }
+          ]
+        },
+        "metadata": {
+          "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+          "model_info": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          },
+          "model_uuid": "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        },
+        "from_finalize": false
+      }
+    },
+    {
+      "arrival_wall_ms_since_open": 6314.29,
+      "raw": {
+        "type": "Metadata",
+        "transaction_key": "deprecated",
+        "request_id": "019dae81-6857-7ca1-916e-6d7102f394f6",
+        "sha256": "9d9e4a8401267094df8ea3bd4ac153db2d6da90992d85d9dce2b3944fadcdc1a",
+        "created": "2026-04-21T05:26:49.696Z",
+        "duration": 5.9999375,
+        "channels": 1,
+        "models": [
+          "1dbdfb4d-85b2-4659-9831-16b3c76229aa"
+        ],
+        "model_info": {
+          "1dbdfb4d-85b2-4659-9831-16b3c76229aa": {
+            "name": "2-general-nova",
+            "version": "2024-01-11.36317",
+            "arch": "nova-2"
+          }
+        }
+      }
+    }
+  ],
+  "local_speech_events": [],
+  "first_local_speech_started_ms": null
+}
